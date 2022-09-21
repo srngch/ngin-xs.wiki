@@ -2,8 +2,8 @@
 
 
 ## Branch naming
-- `main`: 최종 완성본
-- `develop`: 개발
+- `main`
+- `develop`
 - `feature/ISSUE-NUMBER/DETAIL`
 - `bug/ISSUE-NUMBER/DETAIL`
 
